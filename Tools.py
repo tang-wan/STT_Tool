@@ -9,7 +9,13 @@ from itertools import combinations_with_replacement
 def _Info_():
     print("=====")
     print("We have the following methods:")
-    methodList = ("Length()", "MKdir()", "Check_out_Word()", "Process_Word()", "ColorList()", "PlotPara()   ")
+    methodList = ("Length()", 
+                  "MKdir()", 
+                  "Check_out_Word()", 
+                  "Process_Word()", 
+                  "ColorList()", 
+                  "PlotPara()",
+                  )
     for name in methodList:
         print(f"    {name}") 
     print("=====")    
